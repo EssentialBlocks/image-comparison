@@ -2,11 +2,11 @@
 
 /**
  * Plugin Name:     Image Comparison
- * Plugin URI:      https://essential-blocks.com
+ * Plugin URI:      https://essential-blocks.com/
  * Description:     Let the visitors compare images & make your website interactive.
  * Version:         1.4.5
  * Author:          WPDeveloper
- * Author URI:      https://wpdeveloper.net
+ * Author URI:      https://wpdeveloper.com/
  * License:         GPL-3.0-or-later
  * License URI:     https://www.gnu.org/licenses/gpl-3.0.html
  * Text Domain:     image-comparison
